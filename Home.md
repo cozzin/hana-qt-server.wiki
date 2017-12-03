@@ -2,6 +2,13 @@
 ```
 python manage.py runserver
 ```
+모델 갱신
+```
+python manage.py makemigrations blog
+python manage.py migrate blog
+```
+
+----
 REST 다시 설치해야하는 경우, 아래 글 참고
 * https://devissue.wordpress.com/2015/02/03/pycharm%EA%B3%BC-%ED%95%A8%EA%BB%98-django%EC%99%80-restframework%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-rest-api-%EB%A7%8C%EB%93%A4%EA%B8%B0/
 * https://junebuug.github.io/django-rest-framework01/
