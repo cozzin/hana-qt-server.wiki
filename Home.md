@@ -1,4 +1,3 @@
-Welcome to the hana-qt-server wiki!
 서버 실행
 ```
 python manage.py runserver
@@ -13,7 +12,7 @@ pip3 install django
 ```
 
 프로젝트명/Settings.py
-```
+```python
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -30,7 +29,7 @@ INSTALLED_APPS = [
 ]
 ```
 프로젝트명 / urls.py
-```
+```python
 from django.conf.urls import url,include
 from django.contrib import admin
 
